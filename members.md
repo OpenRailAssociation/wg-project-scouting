@@ -14,3 +14,6 @@ The current members of the PSWG are:
 * [Cornelius Schumacher](https://github.com/cornelius) (DB Systel)
 * [Brede Dammen](https://github.com/BredeD) (Entur)
 * [Simon Clavier](https://github.com/SimonClavier) (SNCF)
+* [Piet Vermeir] (Infrabel)
+* [Abdelaziz El Hassouni]  (ONCF)
+* [Ourabag Hamza] (ONCF)
